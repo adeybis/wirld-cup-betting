@@ -1,1 +1,1 @@
-# wirld-cup-betting
+# world-cup-betting
